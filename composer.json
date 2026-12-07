@@ -1,0 +1,19 @@
+{
+    "name": "miguelmaldonado/ejercicio4psr",
+    "description": "Ejercicio 4 de Películas con PSR",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Miguel",
+            "email": "infantemiguel051@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Controller\\": "src/Controller/",
+            "Model\\": "src/Model/",
+            "View\\": "src/View/"
+        }
+    }
+}
